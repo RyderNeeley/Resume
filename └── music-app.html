@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="theme-color" content="#111014">
+    <title>Find Your Sound | My Music Taste</title>
+    <link rel="stylesheet" href="css/music-app.css">
+    <script src="js/music-app.js" defer></script>
+</head>
+<body>
+    <div class="page-shell">
+        <header class="site-header">
+            <a class="brand" href="├── index.html">MY MUSIC TASTE<span>.</span></a>
+            <nav aria-label="Main navigation">
+                <a href="├── index.html">Home</a>
+                <a href="├── scratch.html">Music Page</a>
+                <a class="nav-current" href="└── music-app.html" aria-current="page">Music App</a>
+                <a href="resume.html">My Résumé</a>
+            </nav>
+        </header>
+
+        <main>
+            <section class="hero" aria-labelledby="page-title">
+                <p class="eyebrow">A PERSONAL MUSIC FINDER</p>
+                <h1 id="page-title">Find Your <span>Sound.</span></h1>
+                <p class="hero-copy">
+                    Choose a mood and one of five favorite artists. Explore songs from their
+                    discographies and find your next listen.
+                </p>
+            </section>
+
+            <section class="discovery-layout" aria-label="Music discovery">
+                <div class="selection-panel">
+                    <p class="panel-kicker">SET THE VIBE</p>
+                    <h2>What are you in the mood for?</h2>
+                    <p class="panel-copy">Pick a mood and artist to discover a song from their catalog.</p>
+
+                    <form id="music-form">
+                        <div class="field-group">
+                            <label for="mood">Your mood</label>
+                            <select id="mood" name="mood">
+                                <option value="">Choose a mood</option>
+                                <option value="Happy">Happy</option>
+                                <option value="Sad">Sad</option>
+                                <option value="Relaxed">Relaxed</option>
+                                <option value="Energetic">Energetic</option>
+                                <option value="Nostalgic">Nostalgic</option>
+                                <option value="Confident">Confident</option>
+                                <option value="Romantic">Romantic</option>
+                                <option value="Focused">Focused</option>
+                                <option value="Motivated">Motivated</option>
+                                <option value="Dreamy">Dreamy</option>
+                                <option value="Heartbroken">Heartbroken</option>
+                                <option value="Hopeful">Hopeful</option>
+                                <option value="Playful">Playful</option>
+                                <option value="Angry">Angry</option>
+                                <option value="Party">Party</option>
+                                <option value="Sleepy">Sleepy</option>
+                            </select>
+                            <p class="field-hint">Mood shapes the listening prompt; songs are selected from the chosen artist’s catalog.</p>
+                        </div>
+
+                        <div class="field-group">
+                            <label for="artist">Artist preference</label>
+                            <select id="artist" name="artist">
+                                <option value="">Choose an artist</option>
+                                <option value="Trippie Redd">Trippie Redd</option>
+                                <option value="Andrew Garden">Andrew Garden</option>
+                                <option value="Bazzi">Bazzi</option>
+                                <option value="The Kid LAROI">The Kid LAROI</option>
+                                <option value="Lil Yachty">Lil Yachty</option>
+                            </select>
+                        </div>
+                        <p class="catalog-status" id="catalog-status" role="status" aria-live="polite"></p>
+
+                        <div class="button-row">
+                            <button class="button button-primary" type="submit">Find My Music</button>
+                            <button class="button button-secondary" id="surprise-button" type="button">Surprise Me</button>
+                        </div>
+                        <p class="form-message" id="form-message" role="status" aria-live="polite"></p>
+                    </form>
+
+                    <p class="surprise-note">
+                        Surprise Me keeps your choices, or picks a mood and one of the five artists if you haven’t chosen yet.
+                    </p>
+                </div>
+
+                <aside class="recommendation-panel" aria-label="Your music recommendation">
+                    <div class="recommendation-topline">
+                        <span class="panel-kicker">YOUR NEXT LISTEN</span>
+                        <span class="sparkle" aria-hidden="true">✦</span>
+                    </div>
+                    <div class="empty-state" id="empty-state">
+                        <div class="empty-mark" aria-hidden="true">♫</div>
+                        <h2>Your next favorite is waiting.</h2>
+                        <p>Choose a mood and one of your five favorite artists to explore their discography.</p>
+                    </div>
+
+                    <article class="recommendation-card" id="recommendation-card" aria-labelledby="recommendation-title" hidden>
+                        <div class="artist-artwork-wrap">
+                            <img class="artist-artwork" id="artist-artwork" src="" alt="">
+                            <span class="artist-initials" id="artist-initials" aria-hidden="true"></span>
+                            <span class="artwork-label">FROM THEIR DISCOGRAPHY</span>
+                        </div>
+                        <div class="recommendation-content">
+                            <div class="tag-row">
+                                <span class="tag" id="mood-tag"></span>
+                                <span class="tag tag-muted" id="artist-tag"></span>
+                            </div>
+                            <p class="recommendation-type" id="recommendation-type"></p>
+                            <h2 id="recommendation-title"></h2>
+                            <p class="recommendation-artist" id="recommendation-artist"></p>
+                            <p class="recommendation-album" id="recommendation-album"></p>
+                            <p class="recommendation-reason" id="recommendation-reason"></p>
+                            <a class="listen-link" id="listen-link" href="https://open.spotify.com/" target="_blank" rel="noopener noreferrer">
+                                Find it on Spotify <span aria-hidden="true">↗</span>
+                            </a>
+                        </div>
+                    </article>
+                    <div class="sr-only" id="recommendation-announcement" aria-live="polite" aria-atomic="true"></div>
+                </aside>
+            </section>
+        </main>
+
+        <footer class="site-footer">
+            <span>MY MUSIC TASTE.</span>
+            <p>A little direction for wherever your mood takes you.</p>
+        </footer>
+    </div>
+</body>
+</html>

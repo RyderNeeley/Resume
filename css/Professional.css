@@ -1,0 +1,87 @@
+
+body {
+    background-color: #111014;
+    color: #f5f2f7;
+    font-family: Arial, Helvetica, sans-serif;
+}
+
+.navbar {
+    background-color: #19151f;
+    border-bottom: 1px solid #39303f;
+}
+
+.navbar-brand {
+    font-weight: 800;
+    letter-spacing: 2px;
+}
+
+.hero-section {
+    padding: 110px 0;
+    background: linear-gradient(120deg, #17131d, #35203e);
+}
+
+.hero-section h1 {
+    max-width: 750px;
+    font-size: clamp(2.5rem, 6vw, 5rem);
+    font-weight: 800;
+}
+
+.hero-description {
+    max-width: 600px;
+    color: #c9c1d0;
+    font-size: 1.15rem;
+    margin: 20px 0 30px;
+}
+
+.eyebrow {
+    color: #c18aff;
+    font-size: 0.8rem;
+    font-weight: bold;
+    letter-spacing: 3px;
+}
+
+.btn-accent {
+    background-color: #a45be0;
+    color: white;
+    border: none;
+    padding: 12px 22px;
+}
+
+.btn-accent:hover {
+    background-color: #8541bd;
+    color: white;
+}
+
+.section-heading {
+    margin-bottom: 25px;
+}
+
+.artist-card {
+    height: 100%;
+    background-color: #201c25;
+    border: 1px solid #39313f;
+    border-radius: 12px;
+    overflow: hidden;
+}
+
+.artist-card img {
+    width: 100%;
+    height: 220px;
+    object-fit: cover;
+}
+
+.artist-card p,
+.section-heading p {
+    color: #bcb4c4;
+}
+
+.featured-section {
+    background-color: #201a28;
+}
+
+.site-footer {
+    padding: 25px;
+    text-align: center;
+    color: #99909f;
+    background-color: #151219;
+}
